@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Healing Malang naik motor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6F1;--card:#fff;--ink:#17261E;--mute:#5B6B62;--line:#D9E2DA;--green:#1F5C43;--orange:#D9701F;--chip:#E4EEE6;--travel:#E9EEF5;--hero1:#1F5C43;--hero2:#2F7F5E;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121A16;--card:#1B2620;--ink:#E8F0EA;--mute:#9DB0A4;--line:#2B3A31;--green:#6CC49A;--orange:#F2A260;--chip:#25342B;--travel:#202B36;--hero1:#16382A;--hero2:#1F5C43;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121A16;--card:#1B2620;--ink:#E8F0EA;--mute:#9DB0A4;--line:#2B3A31;--green:#6CC49A;--orange:#F2A260;--chip:#25342B;--travel:#202B36;--hero1:#16382A;--hero2:#1F5C43;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Nunito Sans",system-ui,sans-serif;margin:0;line-height:1.15}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 48px}
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;border-radius:0 0 28px 28px;padding:28px 20px 0;margin:0 -16px 18px;overflow:hidden}
+.hero h1{font-size:clamp(28px,6vw,44px);font-weight:800}
+.hero p{margin:8px 0 14px;opacity:.9;max-width:52ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.facts span{background:rgba(255,255,255,.16);border-radius:99px;padding:5px 12px;font-weight:700;font-size:14px}
+.hero svg{display:block;width:100%;height:auto;margin-top:6px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+nav button{flex:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:9px 16px;font:700 15px "Nunito Sans",sans-serif;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#fff}
+nav button:focus-visible,.pick:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+@media (prefers-color-scheme:dark){nav button[aria-selected="true"]{color:#0d1712}}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pick{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;cursor:pointer;color:var(--ink);font:inherit}
+.pick .ic{font-size:34px}
+.pick h3{font-size:19px;margin:6px 0 2px}
+.pick small{color:var(--mute)}
+.big{font:800 24px "Bricolage Grotesque",sans-serif;color:var(--green);margin-top:10px}
+.sec{margin:26px 0 10px;font-size:22px}
+.bars{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px}
+.bar{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:center;margin:10px 0;font-size:14px;font-weight:700}
+.track{position:relative;height:30px;background:var(--chip);border-radius:99px}
+.fill{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--orange);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;white-space:nowrap;min-width:0;overflow:hidden}
+.axis{display:flex;justify-content:space-between;color:var(--mute);font-size:12px;margin-left:102px}
+.cost{display:grid;gap:8px}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px}
+.row .ic{font-size:26px;width:36px;text-align:center}
+.row b{display:block}.row small{color:var(--mute)}
+.row .amt{margin-left:auto;font-weight:800;text-align:right;white-space:nowrap}
+.total{background:var(--green);color:#fff;border-radius:14px;padding:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-weight:800}
+@media (prefers-color-scheme:dark){.total{color:#0d1712}}
+.tl{position:relative;margin:6px 0 0;padding-left:0}
+.stop{display:grid;grid-template-columns:76px 1fr;gap:12px;margin-bottom:14px}
+.time{font:800 14px "Bricolage Grotesque",sans-serif;color:var(--mute);text-align:right;padding-top:12px;line-height:1.3}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px;display:grid;grid-template-columns:56px 1fr;gap:12px}
+.stop.ride .box{background:var(--travel);border-style:dashed}
+.tile{width:56px;height:56px;border-radius:16px;background:var(--chip);display:grid;place-items:center;font-size:30px}
+.box h3{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{background:var(--chip);border-radius:99px;padding:2px 10px;font-size:13px;font-weight:600;color:var(--mute)}
+.chip.rp{background:var(--orange);color:#fff;font-weight:800}
+@media (prefers-color-scheme:dark){.chip.rp{color:#1a0f05}}
+.box p{margin:4px 0;font-size:15px}
+.tip{color:var(--mute);font-size:14px}
+.note{background:var(--chip);border-radius:14px;padding:12px 14px;margin-top:6px;font-size:15px}
+.cat{margin:18px 0 8px;font-size:18px}
+@media (max-width:520px){.stop{grid-template-columns:1fr;gap:4px}.time{text-align:left;padding:0 4px}.bar{grid-template-columns:70px 1fr}.axis{margin-left:80px}}
+@media (prefers-reduced-motion:no-preference){.hero svg .m{animation:ride 7s ease-in-out infinite alternate}@keyframes ride{to{transform:translateX(130px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>Healing Malang naik motor 🏍️</h1>
+  <p>Satu hari pulang-pergi dari Surabaya, konvoi 4 motor untuk 7 orang lewat jalur arteri non-tol.</p>
+  <div class="facts"><span>📍 87,9 km sekali jalan</span><span>⏱️ ±2 jam 19 menit</span><span>💰 Maks. Rp100rb per orang, all-in</span><span>🌙 Berangkat 02.30 WIB</span><span>🏁 Tiba lagi ±17.20 WIB</span></div>
+  <svg viewBox="0 0 800 110" aria-hidden="true"><path d="M0 110V70C60 40 110 55 170 60S280 20 350 45 470 75 540 40 680 10 800 50V110Z" fill="rgba(255,255,255,.14)"/><path d="M0 110V90C90 70 160 85 250 80S420 55 520 78 700 70 800 88V110Z" fill="rgba(255,255,255,.22)"/><path d="M40 98H760" stroke="#fff" stroke-width="3" stroke-dasharray="10 9" opacity=".7"/><text x="30" y="84" font-size="13" fill="#fff" font-weight="700">Surabaya</text><text x="700" y="84" font-size="13" fill="#fff" font-weight="700">Malang</text><g class="m"><text x="80" y="94" font-size="28">🏍️</text></g></svg>
+</header>
+<nav role="tablist" id="nav"></nav>
+<main id="view"></main>
+</div>
+<script>
+var P=[
+{id:"p1",ic:"🌲",name:"Plan 1: Fokus alam",sub:"Kebun teh dan bukit berkabut, adem dan hemat",n:"2 destinasi",allin:[61,98],tot7:"Rp425rb–685rb",wisata:[25,40],
+ note:"Coban Rondo (Rp35–40rb) dilepas supaya muat. Kalau mau, ganti Bukit Nirwana dengan Coban Rondo: all-in jadi ±Rp86–98rb per orang, masih di bawah Rp100rb. Bawa bekal, tumbler, dan jas hujan.",
+ s:[["02.30–04.50","🏍️","Touring Surabaya ke Malang","Arteri non-tol: Sidoarjo, Gempol, Lawang, Singosari","24 jam","Riding santai konvoi, peregangan di tengah jalan.","Wajib helm SNI, jaket windproof, jas hujan. BBM dan parkir ada di biaya bersama.",0,0,1],
+ ["05.30–09.00","🍃","Wisata Agro Wonosari","Singosari, Kab. Malang","Buka 06.00 (05.00 akhir pekan)","Jalan pagi di kebun teh bertingkat, foto panorama.","Tiket dasar saja, tanpa kolam air hangat. Bawa tumbler dan camilan.",15,25],
+ ["10.00–14.30","⛰️","Bukit Nirwana","Pujon Kidul, Kab. Malang","Buka 08.00","Bukit hijau berkabut, kincir angin, taman bunga, udara sejuk.","Jalan menanjak beraspal, aman untuk motor. Bawa bekal makan siang.",10,15],
+ ["15.00–17.20","🏍️","Pulang Malang ke Surabaya","Arteri non-tol","24 jam","Konvoi pulang sebelum petang.","Pulang sore menghindari macet industri Gempol–Sidoarjo.",0,0,1]]},
+{id:"p2",ic:"🎡",name:"Plan 2: Main dan santai",sub:"Satu wahana kolam, sisanya taman gratis",n:"3 destinasi",allin:[66,98],tot7:"Rp460rb–685rb",wisata:[30,40],
+ note:"Malang Smart Arena (Rp70–75rb) dilepas karena sendirian sudah menghabiskan batas. Kalau ditambahkan, all-in jadi ±Rp136–173rb per orang. Bawa baju renang dan handuk sendiri.",
+ s:[["02.30–04.50","🏍️","Touring Surabaya ke Malang","Arteri non-tol, subuh di masjid rest area","24 jam","Konvoi 4 motor, sholat subuh, sarapan warung lokal di Singosari atau Lowokwaru.","Cek tekanan ban sebelum berangkat.",0,0,1],
+ ["07.00–10.00","🏊","Taman Rekreasi Tlogomas","Lowokwaru, Kota Malang","Buka 07.00","Berenang santai, perosotan air, jalan keliling taman.","Datang pas buka saat air bersih dan sepi.",30,40],
+ ["10.30–12.30","🌳","Fun Garden Malang (jalan santai)","Dinoyo, Lowokwaru","Buka 10.00","Jalan santai dan foto di area taman.","Cukup jalan santai, tidak beli paket permainan.",0,0],
+ ["13.00–14.30","🦆","Hutan Kota Malabar","Klojen, Kota Malang","06.00–17.00","Hutan kota rimbun, danau buatan, jogging track. Istirahat teduh sebelum pulang.","Gratis. Parkir motor Rp2rb sudah di biaya bersama.",0,0],
+ ["15.00–17.20","🏍️","Pulang Malang ke Surabaya","Arteri non-tol","24 jam","Konvoi pulang, tiba ±17.20 WIB.","Istirahat SPBU kalau lelah.",0,0,1]]},
+{id:"p3",ic:"☕",name:"Plan 3: Foto dan kafe",sub:"Satu kafe estetik, sisanya spot foto gratis",n:"1 kafe, 2 taman",allin:[61,98],tot7:"Rp425rb–685rb",wisata:[25,40],
+ note:"Hanya 1 kafe supaya muat. Kalau 3 kafe (Lafayette, Hyde, Gin-Gin), all-in jadi ±Rp121–168rb per orang menurut hitungan sheet. Batas Rp40rb di kafe adalah perkiraanku: pesan menu sharing dibagi 7.",
+ s:[["02.30–04.50","🏍️","Touring Surabaya ke Malang","Arteri non-tol","24 jam","3 boncengan + 1 solo, sholat subuh dan peregangan di Lawang atau Singosari.","BBM dan parkir ditanggung bersama 7 orang.",0,0,1],
+ ["06.00–08.30","🥐","Lafayette Coffee and Eatery","Oro-oro Dowo, Klojen","Buka 06.00","Sarapan estetik gaya vintage Eropa, foto rombongan di sudut arsitektur.","Satu menu sharing dibagi 7 plus minuman sederhana. Jangan pesan minuman mahal satu per satu.",25,40],
+ ["09.00–11.30","🌲","Taman Slamet","Klojen, Kota Malang","24 jam","Taman rindang dengan pergola estetik, spot foto rombongan.","Gratis. Parkir Rp2–3rb sudah di biaya bersama.",0,0],
+ ["12.00–14.30","🦆","Hutan Kota Malabar","Klojen, Kota Malang","06.00–17.00","Foto di antara pohon rimbun dan danau buatan, ngobrol santai sebelum pulang.","Gratis. Bawa tumbler.",0,0],
+ ["15.00–17.20","🏍️","Pulang Malang ke Surabaya","Arteri non-tol","24 jam","Konvoi sore, tiba sebelum petang.","Berangkat pulang 15.00–15.30.",0,0,1]]}];
+var COST=[["⛽","BBM 4 motor pulang-pergi","±190–220 km, 4–5,5 liter per motor",180,260],["🅿️","Parkir dan retribusi","3–4 titik, Rp2–5rb per lokasi",24,60],["🛠️","Kas darurat motor","Tambal ban, nitrogen, pelumas rantai",25,50],["🥤","Minum dan snack konvoi","Air, roti, biskuit untuk 7 orang",21,35]];
+var OPT=[["🌅","Sunrise dan pagi",[["⛰️","Bukit Nirwana","Pujon Kidul · buka 08.00","Rp10–15rb","Bukit hijau berkabut, kincir angin dan taman bunga. Jalan menanjak beraspal, aman untuk motor."],["🌄","Spot Sunrise Wagir","Wagir · 24 jam","Gratis, parkir Rp3–5rb","Matahari terbit dengan lanskap Malang dan Semeru. Tiba sebelum 05.00."]]],
+["🌳","Taman kota untuk istirahat subuh",[["🌲","Taman Slamet","Klojen · 24 jam","Parkir Rp2–3rb","Taman rindang dan pergola. Cocok untuk peregangan dan sarapan ringan setelah tiba."],["🦆","Hutan Kota Malabar","Klojen · 06.00–17.00","Parkir Rp2rb","Hutan rimbun, danau buatan, jogging track. Tenang untuk relaksasi."]]],
+["💧","Alam dan curug",[["🌈","Air Terjun Coban Pelangi","Poncokusumo · 08.00–16.00","Rp15–20rb","Air terjun di lereng Bromo, trekking ±15–20 menit. Jalan motor beraspal mulus."],["🎋","Lembah Gunung Sari, Desa Kucur","Dau · 08.00–16.00 (tutup Jumat)","Rp5–10rb","Kolam mata air jernih di bawah rumpun bambu. Parkir Rp3rb."]]],
+["🌲","Kafe alam untuk sore",[["🌆","Alas Senja Coffee and Eatery","Poncokusumo · 10.00–20.00","Rp20–50rb","Kafe di hutan pinus, pemandangan lembah dan sunset. Alternatif istirahat sebelum pulang."]]],
+["🏡","Villa kalau mau menginap 2H1M",[["🏠","Villa Samawa Kota Malang","Lowokwaru · check-in 14.00","Rp600rb–1,2jt per malam","Patungan ±Rp100rb per orang. Carport aman untuk 4 motor."],["🕌","Villa Jingga Syariah Malang","Merjosari · check-in 14.00","Rp500rb–1jt per malam","Muat 6–10 orang, patungan ±Rp85rb per orang. Halaman berpagar untuk 4 motor."]]]];
+function k(n){return n===0?"Gratis":"Rp"+n+"rb"}
+function rng(a,b){return a===b?k(a):(a===0?"Gratis":"Rp"+a)+"–"+b+"rb"}
+var tabs=[["ring","Ringkasan"],["p1","🌲 Plan 1"],["p2","🎡 Plan 2"],["p3","☕ Plan 3"],["opt","✨ Spot tambahan"]];
+var cur="ring";
+function nav(){var h="";tabs.forEach(function(t){h+='<button role="tab" aria-selected="'+(t[0]===cur)+'" data-t="'+t[0]+'">'+t[1]+'</button>'});document.getElementById("nav").innerHTML=h}
+function ring(){
+ var h='<h2 class="sec" style="margin-top:6px">Pilih suasana harimu</h2><div class="grid">';
+ P.forEach(function(p){h+='<button class="pick" data-t="'+p.id+'"><div class="ic">'+p.ic+'</div><h3>'+p.name+'</h3><small>'+p.sub+'</small><div class="big">Rp'+p.allin[0]+'–'+p.allin[1]+'rb</div><small>per orang, sudah termasuk bensin motor. Total 7 orang: '+p.tot7+'</small></button>'});
+ h+='</div><h2 class="sec">Biaya per orang, garis putus-putus = batas Rp100rb</h2><div class="bars">';
+ P.forEach(function(p){var l=p.allin[0]/120*100,w=(p.allin[1]-p.allin[0])/120*100;h+='<div class="bar"><span>'+p.ic+' Plan '+p.id.slice(1)+'</span><div class="track"><div class="fill" style="left:'+l+'%;width:'+Math.max(w,14)+'%">'+p.allin[0]+'–'+p.allin[1]+'rb</div><i style="position:absolute;left:83.3%;top:-4px;bottom:-4px;border-left:2px dashed var(--ink)"></i></div></div>'});
+ h+='<div class="axis"><span>Rp0</span><span>Rp60rb</span><span>Rp120rb</span></div></div>';
+ h+='<h2 class="sec">Biaya motor dibagi 7 orang 🏍️</h2><div class="cost">';
+ COST.forEach(function(c){h+='<div class="row"><div class="ic">'+c[0]+'</div><div><b>'+c[1]+'</b><small>'+c[2]+'</small></div><div class="amt">Rp'+c[3]+'–'+c[4]+'rb</div></div>'});
+ h+='<div class="total"><span>Total bersama (4 motor)</span><span>Rp250–405rb</span><span>≈ Rp35.700–57.900 per orang</span></div></div>';
+ return h}
+function plan(p){
+ var h='<h2 style="font-size:26px">'+p.ic+' '+p.name+'</h2><p class="tip" style="margin:4px 0 16px">'+p.sub+'</p><div class="tl">';
+ p.s.forEach(function(s){
+  var ride=s[9]?" ride":"";
+  var cost=s[9]?'<span class="chip">Biaya di kas motor</span>':'<span class="chip rp">'+rng(s[7],s[8])+' / orang</span>';
+  h+='<div class="stop'+ride+'"><div class="time">'+s[0]+'<br>WIB</div><div class="box"><div class="tile">'+s[1]+'</div><div><h3>'+s[2]+'</h3><div class="chips"><span class="chip">📍 '+s[3]+'</span><span class="chip">🕒 '+s[4]+'</span>'+cost+'</div><p>'+s[5]+'</p><p class="tip">💡 '+s[6]+'</p></div></div></div>'});
+ h+='</div><div class="total"><span>Biaya wisata</span><span>'+rng(p.wisata[0],p.wisata[1])+' / orang</span><span>Plus motor: Rp'+p.allin[0]+'–'+p.allin[1]+'rb all-in</span></div><div class="note">'+p.note+'</div>';
+ return h}
+function opt(){var h='<h2 style="font-size:26px">✨ Spot cadangan dan tambahan</h2><p class="tip">Semua bisa dicapai dengan motor.</p>';
+ OPT.forEach(function(c){h+='<h3 class="cat">'+c[0]+' '+c[1]+'</h3><div class="grid">';c[2].forEach(function(x){h+='<div class="box" style="grid-template-columns:56px 1fr"><div class="tile">'+x[0]+'</div><div><h3>'+x[1]+'</h3><div class="chips"><span class="chip">📍 '+x[2]+'</span><span class="chip rp">'+x[3]+'</span></div><p class="tip">'+x[4]+'</p></div></div>'});h+='</div>'});return h}
+function show(t){cur=t;nav();var m=document.getElementById("view");
+ m.innerHTML=t==="ring"?ring():t==="opt"?opt():plan(P.filter(function(p){return p.id===t})[0]);window.scrollTo(0,0)}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-t]");if(b)show(b.getAttribute("data-t"))});
+show("ring");
+</script>
+</body>
+</html>
